@@ -3,7 +3,7 @@
 Versions follow Semantic Versioning. The skills and the engine share one version: a skill
 asks for the engine release with the same number, and installs it when it is missing.
 
-## Unreleased
+## 0.7.1 (2026-12-15)
 
 - Watermarks: `watermark: DRAFT` in the front matter (or the theme's `watermark:`) puts the text
   behind every page, written the way Word's Design > Watermark writes it, so it can be changed
