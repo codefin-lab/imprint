@@ -3,7 +3,7 @@
 Versions follow Semantic Versioning. The skills and the engine share one version: a skill
 asks for the engine release with the same number, and installs it when it is missing.
 
-## Unreleased
+## 0.7.2 (2026-12-15)
 
 - Plugin: `imprint` declares `diagram-design` as a dependency, so `/plugin install imprint@imprint`
   installs both. `npx skills` has no dependencies; install diagram-design there as before.
