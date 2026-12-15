@@ -1,6 +1,6 @@
 {
   "name": "imprint",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "description": "Markdown to .docx and .pptx in a theme's design, with standards-based guidance and templates for proposals, BRDs, technical and API specifications, minutes, reports and presentations.",
   "author": {
     "name": "Codefin Lab",
@@ -9,6 +9,9 @@
   "homepage": "https://github.com/codefin-lab/imprint",
   "repository": "https://github.com/codefin-lab/imprint",
   "license": "MIT",
+  "dependencies": [
+    "diagram-design"
+  ],
   "keywords": [
     "docx",
     "pptx",

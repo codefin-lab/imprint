@@ -69,8 +69,10 @@ bash ~/.claude/skills/docgen/scripts/ensure-engine.sh
 ```text
 /plugin marketplace add codefin-lab/imprint
 /plugin install imprint@imprint
-/plugin install diagram-design@imprint
 ```
+
+`imprint` depends on `diagram-design`, so the plugin install adds it from the same marketplace,
+and `claude plugin update imprint@imprint` adds it to an older install that lacks it.
 
 **The command only**, without any skills:
 

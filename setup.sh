@@ -36,7 +36,6 @@ Then install the skills:
   npx skills add cathrynlavery/diagram-design -g
 or, as Claude Code plugins:
   /plugin marketplace add codefin-lab/imprint
-  /plugin install imprint@imprint
-  /plugin install diagram-design@imprint
+  /plugin install imprint@imprint      (adds diagram-design, which it depends on)
 EOF
 exit $missing
