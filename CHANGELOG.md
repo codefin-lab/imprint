@@ -3,6 +3,13 @@
 Versions follow Semantic Versioning. The skills and the engine share one version: a skill
 asks for the engine release with the same number, and installs it when it is missing.
 
+## Unreleased
+
+- Plugin: `imprint` declares `diagram-design` as a dependency, so `/plugin install imprint@imprint`
+  installs both. `npx skills` has no dependencies; install diagram-design there as before.
+- The marketplace's `diagram-design` now comes from `codefin-lab/diagram-design` (Codefin Lab's
+  fork, with the AWS type and Thai labels), not `cathrynlavery/diagram-design`.
+
 ## 0.7.1 (2026-12-15)
 
 - Watermarks: `watermark: DRAFT` in the front matter (or the theme's `watermark:`) puts the text
@@ -10,10 +17,6 @@ asks for the engine release with the same number, and installs it when it is mis
   or removed from that menu. Options: color, opacity, angle, size, font, and `first: false` to
   keep it off the first page; `<!-- watermark: off -->` / `<!-- watermark: on -->` take it off
   a run of pages (each run starts a new page).
-- Plugin: `imprint` declares `diagram-design` as a dependency, so `/plugin install imprint@imprint`
-  installs both. `npx skills` has no dependencies; install diagram-design there as before.
-- The marketplace's `diagram-design` now comes from `codefin-lab/diagram-design` (Codefin Lab's
-  fork, with the AWS type and Thai labels), not `cathrynlavery/diagram-design`.
 
 ## 0.7.0 (2026-11-16)
 
