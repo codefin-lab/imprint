@@ -7,8 +7,6 @@ asks for the engine release with the same number, and installs it when it is mis
 
 - Plugin: `imprint` declares `diagram-design` as a dependency, so `/plugin install imprint@imprint`
   installs both. `npx skills` has no dependencies; install diagram-design there as before.
-- The marketplace's `diagram-design` now comes from `codefin-lab/diagram-design` (Codefin Lab's
-  fork, with the AWS type and Thai labels), not `cathrynlavery/diagram-design`.
 
 ## 0.7.1 (2026-12-15)
 

@@ -11,7 +11,7 @@ general international standards, so a BRD reads like a BRD and an API specificat
 | :-- | :-- |
 | `docgen` | Markdown to .docx: proposals, BRDs, technical and API specifications, minutes, reports |
 | `slides` | Markdown to .pptx on a generated slide master, with layouts and chart and infographic widgets |
-| `diagram-design` | editorial diagrams, [Codefin Lab's fork](https://github.com/codefin-lab/diagram-design) of [Cathryn Lavery's](https://github.com/cathrynlavery/diagram-design) |
+| `diagram-design` | editorial diagrams, by [Cathryn Lavery](https://github.com/cathrynlavery/diagram-design) |
 
 ## Document types
 
@@ -50,7 +50,7 @@ sudo apt install nodejs
 
 ```bash
 npx skills add codefin-lab/imprint -g
-npx skills add codefin-lab/diagram-design -g
+npx skills add cathrynlavery/diagram-design -g
 ```
 
 `-g` installs for your user; leave it out to install into the current project only.

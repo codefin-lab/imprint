@@ -33,7 +33,7 @@ cat <<'EOF'
 
 Then install the skills:
   npx skills add codefin-lab/imprint -g
-  npx skills add codefin-lab/diagram-design -g
+  npx skills add cathrynlavery/diagram-design -g
 or, as Claude Code plugins:
   /plugin marketplace add codefin-lab/imprint
   /plugin install imprint@imprint      (adds diagram-design, which it depends on)
