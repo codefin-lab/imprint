@@ -9,6 +9,9 @@
   "homepage": "https://github.com/codefin-lab/imprint",
   "repository": "https://github.com/codefin-lab/imprint",
   "license": "MIT",
+  "dependencies": [
+    "diagram-design"
+  ],
   "keywords": [
     "docx",
     "pptx",

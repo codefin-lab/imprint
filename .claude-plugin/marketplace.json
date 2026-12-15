@@ -17,9 +17,9 @@
       "name": "diagram-design",
       "source": {
         "source": "github",
-        "repo": "cathrynlavery/diagram-design"
+        "repo": "codefin-lab/diagram-design"
       },
-      "description": "Editorial diagrams (architecture, flowchart, sequence, state machine, ER, timeline, swimlane, and many more) as standalone HTML, SVG and PNG. By Cathryn Lavery."
+      "description": "Editorial diagrams (architecture, AWS architecture, flowchart, sequence, state machine, ER, timeline, swimlane, and many more) as standalone HTML, SVG and PNG, with Thai labels. Codefin Lab's fork of Cathryn Lavery's diagram-design."
     }
   ]
 }
